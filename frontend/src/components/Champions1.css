@@ -1,0 +1,295 @@
+/*
+    Champions1.css - Void Theme Styling
+    For Kha'Zix and Cho'Gath champion pages
+    
+    Theme colors:
+    - Primary: #9d85d2 (Void purple)
+    - Background: #1a092b to #2c0f4a (Dark purple gradient)
+    - Accent: #e0bbee (Light purple)
+    - Dark: #1a092b (Deep purple)
+*/
+
+/* =========================================
+   Page Background and Layout
+   ========================================= */
+
+.champions1-page {
+  min-height: 100vh;
+  background: linear-gradient(to bottom, #1a092b, #2c0f4a, #1a092b);
+  color: #e0bbee;
+}
+
+.champions1-main {
+  padding-left: 0;
+  padding-right: 0;
+  margin: 0 auto;
+  max-width: 92%;
+}
+
+/* =========================================
+   Navigation Bar
+   ========================================= */
+
+.champions1-page .nav-wrapper-morg {
+  background: #9d85d2;
+  border-radius: 2px;
+  position: relative;
+  width: 93%;
+  margin: 10px auto;
+  margin-top: 0;
+  margin-bottom: 3rem;
+}
+
+.champions1-page .navbar-morg {
+  background-color: #1a092b !important;
+  border: 3px solid #9d85d2;
+  border-radius: 7px;
+}
+
+.champions1-page .navbar-morg .navbar-brand,
+.champions1-page .navbar-morg .nav-link {
+  color: #9d85d2 !important;
+  font-weight: bold;
+}
+
+/* =========================================
+   Champion Container Layout
+   ========================================= */
+
+.champions1-page .champion-container {
+  display: flex;
+  gap: 4rem;
+  align-items: stretch;
+  margin-bottom: 6rem;
+}
+
+.champions1-page .champcont-leftcol,
+.champions1-page .champcont-rightcol {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.champions1-page .champcont-leftcol {
+  align-self: flex-start;
+}
+
+/* =========================================
+   Champion Art / Image Carousel
+   ========================================= */
+
+.champions1-page .champion-art {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  font-weight: bold;
+  text-align: center;
+  color: #9d85d2;
+}
+
+/* Navigation buttons container - positioned above image */
+.champions1-page .art-navigation {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+/* Image caption styling */
+.champions1-page .art-caption {
+  text-align: center;
+  margin-bottom: 10px;
+  font-style: italic;
+  font-weight: normal;
+  color: #9d85d2;
+  min-height: 24px; /* Prevents layout shift when caption changes */
+}
+
+/* Image container */
+.champions1-page .artImage {
+  width: 100%;
+  height: auto;
+  display: block;
+  overflow: hidden;
+}
+
+.champions1-page .artImage img {
+  object-fit: cover;
+  display: block;
+  margin: 0 auto;
+  width: 100%;
+  height: auto;
+  border: 2px solid #9d85d2;
+  border-radius: 4px;
+}
+
+/* Arrow navigation buttons */
+.champions1-page .arrow-btn {
+  background-color: #9d85d2;
+  color: #1a092b;
+  border: 1px solid #1a092b;
+  font-weight: bold;
+  padding: 8px 15px;
+  cursor: pointer;
+  border-radius: 5px;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.champions1-page .arrow-btn:hover {
+  background-color: #e0bbee;
+  transform: scale(1.05);
+}
+
+.champions1-page .arrow-btn:active {
+  transform: scale(0.95);
+}
+
+/* =========================================
+   Champion Description
+   ========================================= */
+
+.champions1-page .champion-description {
+  background-color: #3a1d5c;
+  border: 2px solid #9d85d2;
+  border-radius: 4px;
+  padding: 1rem;
+  color: #e0bbee;
+  margin-top: 1rem;
+  line-height: 1.6;
+}
+
+/* =========================================
+   Info Box and Buttons
+   ========================================= */
+
+.champions1-page .info-box {
+  flex-grow: 1;
+  background-color: #3a1d5c;
+  border: 2px solid #9d85d2;
+  border-radius: 4px;
+  padding: 1rem;
+  color: #e0bbee;
+  overflow-y: auto;
+  line-height: 1.6;
+  min-height: 300px;
+}
+
+.champions1-page .info-buttons {
+  display: flex;
+  gap: 10px;
+  margin-top: 1rem;
+  height: auto;
+  width: 100%;
+}
+
+.champions1-page .info-buttons button {
+  background-color: #9d85d2;
+  color: #1a092b;
+  font-weight: bold;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  padding: 15px 10px;
+  width: 100%;
+  transition: background-color 0.2s ease-in-out, transform 0.1s ease;
+}
+
+.champions1-page .info-buttons button:hover {
+  background-color: #e0bbee;
+  transform: translateY(-2px);
+}
+
+.champions1-page .info-buttons button:active {
+  transform: translateY(0);
+}
+
+/* =========================================
+   Gameplay Link
+   ========================================= */
+
+.champions1-page .gameplay-link {
+  margin-top: 1rem;
+}
+
+.champions1-page .gameplay-link a {
+  display: block;
+  background-color: #3a1d5c;
+  border: 2px solid #9d85d2;
+  border-radius: 4px;
+  padding: 1rem;
+  color: #e0bbee;
+  text-decoration: none;
+  text-align: center;
+  font-weight: bold;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.champions1-page .gameplay-link a:hover {
+  background-color: #4c2a75;
+  transform: scale(1.02);
+}
+
+/* =========================================
+   Champion Section
+   ========================================= */
+
+.champions1-page .champion-section {
+  position: relative;
+  width: 100%;
+}
+
+/* =========================================
+   Footer
+   ========================================= */
+
+.champions1-page footer .text-muted {
+  color: #e0bbee !important;
+}
+
+.champions1-page footer hr {
+  border-color: #9d85d2;
+  opacity: 0.5;
+}
+
+/* =========================================
+   Utility Classes
+   ========================================= */
+
+.champions1-page div.divbreak {
+  min-height: 0.8rem;
+}
+
+/* =========================================
+   Responsive Design
+   ========================================= */
+
+@media (max-width: 768px) {
+  .champions1-page .champion-container {
+    flex-direction: column;
+    gap: 2rem;
+  }
+
+  .champions1-page .info-buttons {
+    flex-wrap: wrap;
+  }
+
+  .champions1-page .info-buttons button {
+    flex: 1 1 45%;
+    min-width: 150px;
+  }
+
+  .champions1-page .art-navigation {
+    justify-content: space-around;
+  }
+}
+
+@media (max-width: 480px) {
+  .champions1-page .info-buttons button {
+    flex: 1 1 100%;
+  }
+
+  .champions1-page .arrow-btn {
+    padding: 6px 12px;
+    font-size: 14px;
+  }
+}

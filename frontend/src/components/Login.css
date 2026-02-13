@@ -1,0 +1,137 @@
+/* Container to center everything */
+.wireframe-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-family: 'Comic Sans MS', 'Chalkboard SE', sans-serif; 
+  padding: 20px;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* Navbar */
+.wf-navbar {
+  width: 100%;
+  border: 2px solid #aaa;
+  border-radius: 10px;
+  padding: 15px;
+  margin-bottom: 40px;
+  color: #aaa;
+  text-align: left;
+}
+
+/* Main Card */
+.wf-card {
+  border: 2px solid #000;
+  border-radius: 25px;
+  padding: 40px;
+  width: 100%;
+  max-width: 400px;
+  display: flex;
+  flex-direction: column;
+  background: grey;
+  color: black;
+}
+
+.wf-title {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 30px;
+  font-weight: 500;
+}
+
+/* Inputs */
+.wf-field-group {
+  margin-bottom: 15px;
+  text-align: left;
+}
+
+.wf-field-group label {
+  display: block;
+  font-size: 1.1rem;
+  margin-bottom: 5px;
+  margin-left: 5px;
+}
+
+.wf-input {
+  width: 100%;
+  padding: 12px;
+  border: 2px solid #000;
+  border-radius: 12px;
+  font-size: 1rem;
+  font-family: inherit;
+  box-sizing: border-box;
+}
+
+/* "OR" Badge */
+.wf-or-container {
+  text-align: left;
+  margin: -5px 0 10px 0;
+}
+
+.wf-or-badge {
+  border: 2px solid #666;
+  border-radius: 8px;
+  padding: 2px 8px;
+  font-size: 0.9rem;
+  color: #444;
+  background: white;
+  margin-left: 5px;
+}
+
+/* Buttons */
+.wf-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 15px;
+  margin-top: 10px;
+}
+
+.wf-btn-login {
+  border: 2px solid #000;
+  background: white;
+  color: black;
+  padding: 8px 30px;
+  border-radius: 8px;
+  font-size: 1.2rem;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.wf-btn-login:hover {
+  background: #f0f0f0;
+}
+
+/* Admin Button */
+.wf-admin-group {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.wf-btn-admin {
+  border: 2px solid #000;
+  background: white;
+  color: red; 
+  padding: 5px 20px;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.wf-admin-label {
+  font-size: 0.8rem;
+  color: #bbb;
+  border: 1px solid #ddd;
+  padding: 2px 8px;
+  border-radius: 4px;
+  margin-top: 4px;
+}
+
+.wf-footer-link {
+  margin-top: 30px;
+  text-align: center;
+  font-size: 0.9rem;
+}

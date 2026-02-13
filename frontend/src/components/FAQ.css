@@ -1,0 +1,160 @@
+/*
+    FAQ.css - Shurima theme styling
+*/
+
+/* Page Layout */
+.faq-page {
+  min-height: 100vh;
+  background: linear-gradient(to bottom, #2c2104, #403006, #2c2104);
+  color: #f0e6d2;
+}
+
+.faq-main {
+  max-width: 900px;
+  margin: 0 auto;
+  padding-bottom: 3rem;
+}
+
+/* Navigation */
+.faq-page .nav-wrapper-morg {
+  background: #f0e6d2;
+  width: 93%;
+  margin: 10px auto 3rem;
+  border-radius: 2px;
+}
+
+.faq-page .navbar-morg {
+  background-color: #785a28 !important;
+  border: 3px solid #c8aa6e;
+  border-radius: 7px;
+}
+
+.faq-page .navbar-brand {
+  color: #f0e6d2 !important;
+  font-weight: bold;
+  font-size: 1.5rem;
+}
+
+/* Page Title */
+.page-title {
+  text-align: center;
+  font-size: 2.5rem;
+  color: #f0e6d2;
+  font-weight: bold;
+  margin-bottom: 2rem;
+  text-shadow: 2px 2px 4px #1e2328;
+}
+
+/* Control Buttons */
+.faq-controls {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.control-btn {
+  padding: 0.75rem 1.5rem;
+  background-color: #c89b3c;
+  color: #1e2328;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.control-btn:hover {
+  background-color: #f0e6d2;
+}
+
+/* Accordion */
+.faq-accordion {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.accordion-item {
+  background-color: #1e2328;
+  border: 2px solid #c89b3c;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.accordion-header {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.25rem;
+  background-color: #1e2328;
+  color: #f0e6d2;
+  border: none;
+  font-weight: bold;
+  font-size: 1.1rem;
+  text-align: left;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.accordion-header:hover {
+  background-color: #2a3a42;
+}
+
+.accordion-header.active {
+  background-color: #0d3850;
+}
+
+.accordion-icon {
+  font-size: 1.5rem;
+  color: #c89b3c;
+  font-weight: bold;
+}
+
+.accordion-body {
+  padding: 1.25rem;
+  background-color: #1e2328;
+  color: #f0e6d2;
+  line-height: 1.6;
+  border-top: 1px solid #c89b3c;
+}
+
+/* Footer */
+.faq-page footer .text-muted {
+  color: #f0e6d2 !important;
+}
+
+.faq-page footer hr {
+  border-color: #c89b3c;
+  opacity: 0.5;
+}
+
+/* Utility */
+.faq-page div.divbreak {
+  min-height: 0.8rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .page-title {
+    font-size: 2rem;
+  }
+
+  .faq-controls {
+    flex-direction: column;
+  }
+
+  .control-btn {
+    width: 100%;
+  }
+
+  .accordion-header {
+    font-size: 1rem;
+    padding: 1rem;
+  }
+
+  .accordion-body {
+    padding: 1rem;
+  }
+}

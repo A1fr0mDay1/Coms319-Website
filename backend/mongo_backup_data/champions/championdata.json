@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "key": "urgot",
+    "name": "Urgot",
+    "page": "Champions2",
+    "images": [
+      { "url": "/champions/Urgot_Splash_Oldest.jpg", "label": "Original Urgot Splash" },
+      { "url": "/champions/Urgot_Splash_Old.jpg", "label": "Old Urgot Splash" },
+      { "url": "/champions/CurrentUrgot.jpg", "label": "Current Urgot Splash" }
+    ],
+    "description": "Once a Noxian headsman, Urgot was betrayed and turned into a monster of steel and vengeance. In-game, Urgot is a juggernaut who grinds down his enemies with relentless shotgun knees and precise, punishing bursts. He thrives on attrition and timing, turning duels into grim, mechanical finishers.",
+    "info": {
+      "rework": "Urgot’s 2017 rework completely redefined him. The old version was a short-ranged marksman with awkward scaling and identity issues, while the rework transformed him into a brutal lane bully and executioner-style juggernaut (one wise, infamous LoL SoloQ player, with a deep infamous head dent, would even now consider him melee..). His ultimate, Fear Beyond Death, introduced one of the most cinematic finishers in League, dragging enemies into his grinder if they fell below a health threshold. Later balance updates adjusted his durability and damage ratios to keep him viable but not oppressive, and tweaks to his shotgun legs refined how he traded in lane and scaled into the mid game.",
+      "ability": "Before his rework, Urgot’s kit centered around corrosive debuffs and lock-on projectiles, playing more like a hybrid of marksman and tank. His iconic Acid Hunter and Noxian Corrosive Charge combo defined him for years. Post-rework, Riot replaced the target-lock style with a more visceral design — his Echoing Flames gave him directional zone control through his leg cannons, Disdain added displacement and engage potential, and Fear Beyond Death became one of the game’s most distinctive executions.",
+      "stats": "Urgot’s base stats have shifted dramatically through patches. His early rework patches boosted his base health and resistances to cement his juggernaut identity, while his attack range and movement speed were reduced to keep him grounded in close combat. Riot later balanced him with lower base damage and better scaling, rewarding mechanical precision over raw stat checks. His passive and ability ratios have been fine-tuned multiple times to balance lane dominance with late-game relevance.",
+      "moments": "His rework and addition of the chain pull finisher — a perfect fusion of gameplay and spectacle that cemented Urgot’s rework as one of Riot’s most successful transformations."
+    },
+    "youtubeUrl": "https://www.youtube.com/watch?v=1bQtJZW1x08",
+    "youtubeText": "Urgot: Champion Spotlight (Source: Riot Games)"
+  },
+  {
+    "id": 2,
+    "key": "sivir",
+    "name": "Sivir",
+    "page": "Champions2",
+    "images": [
+      { "url": "/champions/Sivir_Splash_Older.jpg", "label": "Second Iteration of Sivir's Original Splash" },
+      { "url": "/champions/Sivir_Splash_Old.jpg", "label": "Old Sivir Splash" },
+      { "url": "/champions/CurrentSivir.jpg", "label": "Current Sivir Splash" }
+    ],
+    "description": "Sivir is a deadly Shuriman mercenary known for her unmatched skill with her legendary crossblade. A natural leader and tactician, she thrives on precision, speed, and control, commanding the battlefield with ricocheting blades and the rallying cry of her team-wide speed boosts. She is a descendent of Azir.",
+    "info": {
+      "rework": "Sivir’s most defining update came with her mid-scope rework in 2022 (Patch 12.13), which modernized her kit while preserving her identity as a spell-shielding marksman. Before that, she received a visual and gameplay overhaul in 2014 that refined her animations, hitboxes, and clarity. Earlier patches focused on rebalancing her wave-clear and late-game scaling, often swinging her between oppressive early-game power and scaling hypercarry. The 2022 changes emphasized shorter attack windows and stronger burst moments, turning her from a safe utility ADC into a more aggressive, skill-driven fighter who must commit to her ricochets and positioning.",
+      "ability": "Over the years, Sivir’s abilities have evolved from simple damage tools into more responsive, team-oriented mechanics. Her Q – Boomerang Blade originally had flat scaling and a hefty mana cost, but later updates gave it more rewarding angles and speed-based scaling. W – Ricochet used to give infinite bounces with full crit interactions, which made her wave-clear unrivaled; now it’s a tighter burst window with lower uptime. E – Spell Shield has remained her core defensive identity, but its mana refund and timing have been tuned repeatedly. Her R – On The Hunt began as a long-lasting global movement speed buff; modern updates transformed it into a shorter, high-impact engage tool that spikes fights rather than sustaining them.",
+      "stats": "Sivir’s base stats have seen numerous overhauls, often in line with her role shifts. Her attack range and movement speed have been adjusted multiple times—reducing her early safety while increasing her combat potential when fully committing. Attack speed scaling and AD ratios were frequently tuned to keep her in line with faster-scaling marksmen like Jinx and Kai’Sa. The 2022 rework notably reduced her sustain and mana regeneration but boosted her damage per window, rewarding sharper, shorter trades over endless poke.",
+      "moments": "One of the most iconic Sivir moments came during the 2015 World Championship quarterfinals when SK Telecom T1 used her as the engine of their flawless macro play. In a decisive game, Bang’s Sivir perfectly timed her On The Hunt to enable an instant engage from Bengi and MaRin, collapsing on the enemy backline before they could even react. The synchronized burst erased the opposition, sealing SKT’s domination and cementing Sivir’s reputation as the heartbeat of coordinated teamfighting—a champion who turns communication and timing into unstoppable momentum."
+    },
+    "youtubeUrl": "https://www.youtube.com/watch?v=6NkXkpHnf30&t=127s",
+    "youtubeText": "Sivir: Champion Spotlight (Source: Riot Games)"
+  },
+  {
+    "id": 3,
+    "key": "khazix",
+    "name": "Kha'Zix",
+    "page": "Champions1",
+    "images": [
+      { "url": "/champions/khazix_splash.jpg", "label": "Current Kha'Zix Splash" },
+      { "url": "/champions/darkstar_Khazix.jpg", "label": "Dark Star Kha'Zix Splash" },
+      { "url": "/champions/crystal_khazix.jpg", "label": "Crystal Kha'Zix Splash" }
+    ],
+    "description": "A vicious Void predator, Kha'Zix infiltrated Valoran to devour the land's most promising creatures. With each kill he absorbs his prey's strength, evolving to become more powerful.",
+    "info": {
+      "rework": "Kha'Zix has not had a full-scale Visual and Gameplay Update (VGU), but has received significant changes over the years, particularly to his evolution system and the concept of 'Isolation' to better define his assassin playstyle.",
+      "ability": "His core identity revolves around evolving his abilities with his passive. Kha Zix gains increased damage against targets who are ioslated, properlly fitting his design as the perfect hunter. Taste Their Fear (Q) is his primary damage tool, dealing increased damage against isolated targets. Void Spike (W) provides poke and slow, while Leap (E) gives him mobility. His ultimate, Void Assault, grants him invisiability and the ability to evolve.",
+      "stats": "Adjustments to Kha'Zix often target the bonus damage from his Isolation mechanic or the cooldown on his Leap (E), which can be reset on kills or assists after evolution. Being an hunter type character its important to balance Kha'Zix damage and mobility so he can be viable but not to overwhelming to face.",
+      "moments": "Due to most of his power coming from catching targets off guard Kha'zix is not picked much in professional play due to the increase in team communication. However whenever a player does pick Kha'zix the crowd energy always rises as it means the game will be fast paced and exciting."
+    },
+    "youtubeUrl": "https://www.youtube.com/watch?v=jKLK9zFiVII",
+    "youtubeText": "Kha'Zix: Champion Spotlight (Source: Riot Games)"
+  },
+  {
+    "id": 4,
+    "key": "chogath",
+    "name": "Cho'Gath",
+    "page": "Champions1",
+    "images": [
+      { "url": "/champions/ChogathSplash.jpg", "label": "Cho'Gath Original Splash" },
+      { "url": "/champions/ChogathSkin.jpg", "label": "Nightmare Cho'Gath Skin" },
+      { "url": "/champions/ChogathDarkstar.jpg", "label": "Dark Star Cho'Gath Skin" }
+    ],
+    "description": "A terrifying creature born from the Void, Cho'Gath is a monster whose insatiable hunger causes him to grow in size and power with every victim he consumes.",
+    "info": {
+      "rework": "Cho'Gath received a texture and model update but has not had a full VGU. His kit is one of the originals and maintains a classic design, focusing on crowd control and his unique feast mechanic allowing him to consume his eneimes to grow in size and strength.",
+      "ability": "His kit is defined by disruption and consumption. Rupture (Q) knocks up enemies, Feral Scream (W) prevents enemies from using abilites, and his ultimate, Feast (R), deals massive  damage and grants him permanent health and size on a killing blow.",
+      "stats": "Balance changes for Cho'Gath often focus on the health gained from his Feast stacks or the mana costs of his abilities. Finding a balance between his total health and damage most always be kept in mind when tuning his strength as an unkillable late-game tank.",
+      "moments": "One legendary Cho'Gath moment came in the 2017 world finals when korean player Huni stunned all 5 enemy player with 1 ability allowing his team to close the gap and eventually win the game."
+    },
+    "youtubeUrl": "https://www.youtube.com/watch?v=GJ8QI_7puvU",
+    "youtubeText": "Cho'Gath: Champion Spotlight (Source: Riot Games)"
+  },
+  {
+    "id": 5,
+    "key": "nasus",
+    "name": "Nasus",
+    "page": "Champions3",
+    "images": [
+      { "url": "/champions/nasus_splash.jpg", "label": "Nasus Original Splash" },
+      { "url": "/champions/nasus_shurima.jpg", "label": "Galactic Nasus Skin" },
+      { "url": "/champions/nasus_skin.jpg", "label": "Infernal Nasus Skin" }
+    ],
+    "description": "Nasus is an imposing, jackal-headed Ascended being from ancient Shurima, a heroic figure regarded as a demigod by the people of the desert.",
+    "info": {
+      "rework": "Nasus received a significant visual update to modernize his model and animations, bringing his appearance in line with his lore as a Shuriman Ascended. While his visuals have been updated to a more modern style, his core gameplay ki has remained largely the same.",
+      "ability": "His Siphoning Strike (Q) is his signature ability, allowing him to permanently gain damage by landing the killing blow on enemies. Wither (W) is one of the most potent slows in the game not only reducing a targets move speed but their attack speed as well. His ultimate, Fury of the Sands, makes him a terrifying raid boss gaining massivly increased size and stats.",
+      "stats": "Balance changes for Nasus often revolve around the early-game cooldown of his Siphoning Strike or the effectiveness of his Wither. For a character that can become stronger all game it is important to make sure they have a weak early game to keep balance fair.",
+      "moments": "Nasus was last picked in professional play in 2024 when he was used as a counter to the enemy team composition. Despite him starting the game well his team could not keep up and they were eventually defeated. Due to his ability to be targeted by a well cordinated team in the early game Nasus is not often picked in professional play."
+    },
+    "youtubeUrl": "https://www.youtube.com/watch?v=J0nljt82ozo",
+    "youtubeText": "Nasus: Champion Spotlight (Source: Riot Games)"
+  },
+  {
+    "id": 6,
+    "key": "azir",
+    "name": "Azir",
+    "page": "Champions3",
+    "images": [
+      { "url": "/champions/Azir_old_splash.jpg", "label": "Old Azir Splash" },
+      { "url": "/champions/Azir_rework_splash.jpg", "label": "Reworked Azir Splash" },
+      { "url": "/champions/Azir_skin.jpg", "label": "Attorney Azir Skin" }
+    ],
+    "description": "Azir was a mortal emperor of Shurima in a far distant age, a proud man who stood at the cusp of immortality. His hubris saw him betrayed and murdered at the moment of his greatest triumph, but now, millennia later, he has been reborn as an Ascended being of immense power.",
+    "info": {
+      "rework": "Azir's 'rework' was more of a scope adjustment, shifting him from a long-range artillery mage to a mid-range, sustained damage dealer. This was done to give opponents more opportunities to fight him, while preserving his core sand-soldier gameplay.",
+      "ability": "Azir commands Sand Soldiers, repositioning them with Conquering Sands (Q) to attack enemies. Shifting Sands (E) allows him to dash to his soldiers, and his ultimate, Emperor's Divide, creates a wall of soldiers that knocks back enemies.",
+      "stats": "Due to his complexity and power in pro play, Azir has been the subject of countless balance changes, often targeting his soldiers' attack range, his dash's shield, or the base damage of his abilities to keep him in check.",
+      "moments": "The 'Shurima Shuffle,' a difficult mechanical combo where Azir uses his E-Q dash to get behind the enemy team and push them back with his ultimate, is one of the most famous and game-changing plays in League of Legends history. One specific moment game during the playoffs last year when a player moved all five enemy players into his teams base causing them to take increase damage and winning the game."
+    },
+    "youtubeUrl": "https://www.youtube.com/watch?v=eYndFWvJaBE",
+    "youtubeText": "Azir: Champion Spotlight (Source: Riot Games)"
+  }
+]

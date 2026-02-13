@@ -1,0 +1,391 @@
+.champions2-page {
+  min-height: 100vh;
+  width: 100%;
+  background: linear-gradient(120deg,
+    #0A1428 0%,
+    #0A1428 20%,
+    #0d1932 22%,
+    #0f1b34 23%,
+    #0d1831 24%,
+    #0A1428 30%,
+    #0A1428 47%,
+    #0c172f 49%,
+    #0d172d 50%,
+    #0b162d 51%,
+    #0A1428 53%,
+    #0b162c 56.5%,
+    #0A1428 60%,
+    #091122 76%,
+    #0c162b 77%,
+    #0b162c 78%,
+    #091122 80%,
+    #0A1428 100%
+  );
+  box-shadow: inset 0 0 0 100vw rgba(0, 0, 0, 0.167);
+}
+
+.champions2-page main.container {
+    padding-left: 0;
+    padding-right: 0;
+    margin: 0 auto;
+    max-width: 92%;
+}
+
+.champions2-page body {
+    /* background-color: #0A1428; */
+
+    background: linear-gradient(120deg,
+            #0A1428 0%,
+
+            #0A1428 20%,
+            #0d1932 22%,
+            #0f1b34 23%,
+            #0d1831 24%,
+            #0A1428 30%,
+
+            #0A1428 47%,
+            #0c172f 49%,
+            #0d172d 50%,
+            #0b162d 51%,
+            #0A1428 53%,
+
+            #0b162c 56.5%,
+
+            #0A1428 60%,
+            #091122 76%,
+            #0c162b 77%,
+            #0b162c 78%,
+            #091122 80%,
+
+
+            #0A1428 100%);
+    box-shadow: inset 0 0 0 100vw rgba(0, 0, 0, 0.167);
+    height: 100%;
+    margin: 0;
+    min-height: 100vh;
+}
+
+.champions2-page .bodyHome {
+    background: linear-gradient(120deg,
+            #121f3f 0%,
+
+            #121f3f 20%,
+            #15254a 22%,
+            #18284d 23%,
+            #152448 24%,
+            #121f3f 30%,
+
+            #121f3f 47%,
+            #142347 49%,
+            #152245 50%,
+            #132144 51%,
+            #121f3f 53%,
+
+            #132043 56.5%,
+
+            #121f3f 60%,
+            #101a36 76%,
+            #132042 77%,
+            #132043 78%,
+            #101a36 80%,
+
+            #121f3f 100%);
+}
+
+.champions2-page h1 {
+    color: #C8AA6E;
+}
+
+.lp-nav-wrapper-morg,
+.mcp-nav-wrapper-morg {
+    background: #C8AA6E;
+    border-radius: 2px;
+    position: relative;
+    width: 93%;
+    margin: 10px auto;
+    margin-top: 0;
+}
+
+/* .champions2-page .lp-nav-wrapper-morg {
+    margin-bottom: 4rem;
+}
+
+.champions2-page .mcp-nav-wrapper-morg {
+    margin-bottom: 9rem;
+} */
+
+
+.navbar-morg {
+    background-color: #071021 !important;
+    border: 3px solid #C8AA6E;
+    border-radius: 7px;
+}
+
+.navbar-morg .navbar-brand,
+.navbar-morg .nav-link,
+.navbar-morg .form-control,
+.navbar-morg .btn {
+    color: #C8AA6E !important;
+    text-shadow: 0px 0px 5px rgb(0, 0, 0);
+}
+
+.champions2-page .champion-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 5rem;
+    margin-bottom: 6rem;
+    align-items: stretch;
+}
+
+
+.champions2-page .champion-art {
+    position: relative;
+    /* border: 2px solid #C8AA6E;
+            border-radius: 8px; */
+    width: 100%;
+    display: inline-block;
+    align-items: center;
+    justify-content: center;
+    color: #C8AA6E;
+    font-weight: bold;
+    text-align: center;
+    /* padding: 1rem; */
+}
+
+.champions2-page .artImage {
+    width: 100%;
+    height: auto;
+    display: block;
+    overflow: hidden;
+}
+
+.champions2-page .arrow-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: #C8AA6E;
+    color: #0A1428;
+    border: none;
+    font-weight: bold;
+    padding: 0.5rem 1rem;
+    cursor: pointer;
+    border-radius: 50%;
+}
+
+.champions2-page .arrow-left {
+    left: -1.5rem;
+}
+
+.champions2-page .arrow-right {
+    right: -1.5rem;
+}
+
+.champions2-page .champion-description,
+.champions2-page .gameplay-link,
+.champions2-page .info-box {
+    background-color: #13284C;
+    border: 2px solid #C8AA6E;
+    border-radius: 8px;
+    padding: 1rem;
+    color: #ffffff;
+    margin-top: 1rem;
+    overflow: hidden;
+    text-shadow: 0.5px 0.5px 1.5px rgb(0, 0, 0);
+}
+
+.champions2-page .champion-description {
+    height: 200px;
+}
+
+.champions2-page .info-box {
+    height: 100%;
+    width: 100%;
+    margin: 0 auto;
+    padding: 1.2rem;
+}
+
+.champions2-page .info-buttons1,
+.champions2-page .info-buttons2 {
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 5px;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+    height: 75px;
+    width: 100%;
+}
+
+.champions2-page .info-buttons1 button,
+.champions2-page .info-buttons2 button {
+    background-color: #C8AA6E;
+    color: #0A1428;
+    font-weight: bold;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    width: 100%;
+}
+
+.champions2-page .info-buttons1 button:hover,
+.champions2-page .info-buttons2 button:hover {
+    background-color: #FFD700;
+}
+
+.champions2-page .gameplay-link {
+    padding-top: 0.8rem;
+}
+
+.champions2-page .gameplay-link a {
+    text-shadow: 1px 1px 3px rgb(0, 0, 0);
+}
+
+.champions2-page .champion-section {
+    margin-top: 3rem;
+    position: relative;
+    width: 100%;
+}
+
+.champions2-page div.artImage img {
+    object-fit: cover;
+    display: block;
+    margin: 0 auto;
+    width: 100%;
+    height: auto;
+    border: 2px solid #C8AA6E;
+    border-radius: 8px;
+}
+
+.champions2-page div.divbreak {
+    min-height: 0.8rem;
+}
+
+.champions2-page div.champcont-leftcol {
+    display: block;
+    height: fit-content;
+}
+
+.champions2-page div.champcont-rightcol {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    /* match stretched grid item */
+}
+
+.champions2-page img.morgCarouselImage {
+    /* Note: breaks the original aspect ratio */
+    width: 100%;
+    height: 100%;
+}
+
+.champions2-page div.carousel-frame {
+    position: absolute;
+    width: 65%;
+    /* left: 50%;
+    right: auto; */
+
+    margin-left: auto;
+    margin-right: auto;
+    left: 0;
+    right: 0;
+    margin-bottom: 5rem;
+
+    border: 5px solid black;
+}
+
+.champions2-page .morgSectionC {
+    min-height: 600px;
+}
+
+.champions2-page .card {
+    background-color: #13284C;
+    font-size: 18px;
+    padding: 20px;
+    margin: 1rem;
+    width: 80%;
+    height: auto;
+    display: inline-block;
+    flex-wrap: wrap;
+    color: #fff;
+    text-shadow: 1px 1px 2px black;
+}
+
+.champions2-page .card img {
+    float: left;
+    margin-right: 1rem;
+    width: 20%;
+    border: 2px solid black;
+}
+
+.champions2-page .text-center p {
+    color: #fff
+}
+
+.champions2-page hr {
+    color: rgb(202, 202, 202);
+}
+
+.champions2-page .cH1 {
+    color: #C8AA6E;
+    text-shadow: 1px 1px 3px rgb(0, 0, 0);
+}
+
+.champions2-page .cPara {
+    opacity: 75%;
+    text-shadow: 1.5px 1.5px 1.5px rgb(0, 0, 0);
+}
+
+.champions2-page .region-chooser {
+    cursor: pointer;
+    padding: 15px;
+    text-align: center;
+    border: 3px solid transparent;
+    /* Transparent border for initial state */
+    border-radius: 8px;
+    transition: transform 0.3s ease, border-color 0.3s ease;
+    /* Smooth hover transition */
+    margin-top: 1rem;
+}
+
+/* Hover effect for champion selection: scale up and show border */
+.champions2-page .region-chooser:hover {
+    transform: scale(1.05);
+    border-color: #f0e6d2;
+    /* Light border on hover */
+}
+
+/* Styling for images within the champion chooser */
+.champions2-page .region-chooser img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    /* Ensure images cover the area without distortion */
+    border-radius: 5px;
+    margin-bottom: 1rem;
+}
+
+/* Styling for champion names in the chooser */
+.champions2-page .region-chooser h2 {
+    color: #f0e6d2;
+    font-weight: bold;
+}
+
+.champions2-page .inlD {
+    display: inline;
+}
+
+.champions2-page .champions2-main {
+  margin-top: 3rem;
+}
+
+.champions2-page .info-buttons1,
+.champions2-page .info-buttons2 {
+  height: 48px;
+}
+
+.champions2-page .info-buttons1 button,
+.champions2-page .info-buttons2 button {
+  height: 48px;
+  padding: 0;
+  line-height: 1;
+  border-radius: 6px;
+}

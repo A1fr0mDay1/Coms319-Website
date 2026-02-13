@@ -1,0 +1,139 @@
+.quiz-page .quiz-header {
+  margin-top: 2rem;
+  margin-bottom: 2rem;
+}
+
+.quiz-page .quiz-main {
+  max-width: 92%;
+}
+
+.quiz-page .quiz-card {
+  background-color: rgba(0, 0, 0, 0);
+  margin-bottom: 2.5rem;
+}
+
+.quiz-page .quiz-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 0.75rem;
+}
+
+.quiz-page .quiz-num {
+  color: #c8aa6e;
+  font-weight: bold;
+  font-size: 1.25rem;
+  text-shadow: 1px 1px 2px rgb(0, 0, 0);
+}
+
+.quiz-page .quiz-meta {
+  text-align: right;
+  color: #ffffff;
+  opacity: 0.9;
+  text-shadow: 1px 1px 2px rgb(0, 0, 0);
+}
+
+.quiz-page .quiz-champ {
+  font-weight: bold;
+}
+
+.quiz-page .quiz-key {
+  font-size: 0.9rem;
+  opacity: 0.8;
+}
+
+.quiz-page .quiz-prompt {
+  height: auto;
+}
+
+.quiz-page .quiz-options {
+  margin-top: 0.9rem;
+  background-color: #13284c;
+  border: 2px solid #c8aa6e;
+  border-radius: 8px;
+  padding: 1rem;
+  color: #ffffff;
+  text-shadow: 0.5px 0.5px 1.5px rgb(0, 0, 0);
+}
+
+.quiz-page .quiz-option {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.5rem 0;
+  cursor: pointer;
+}
+
+.quiz-page .quiz-option input {
+  transform: scale(1.15);
+}
+
+.quiz-page .quiz-actions {
+  display: flex;
+  gap: 0.75rem;
+  margin-top: 1.5rem;
+  margin-bottom: 3rem;
+}
+
+.quiz-page .quiz-btn {
+  background-color: #c8aa6e;
+  color: #0a1428;
+  font-weight: bold;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  padding: 0.8rem 1.2rem;
+}
+
+.quiz-page .quiz-btn.secondary {
+  background-color: #13284c;
+  color: #ffffff;
+  border: 2px solid #c8aa6e;
+}
+
+.quiz-page .quiz-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.quiz-page .quiz-progress {
+  margin-bottom: 2rem;
+}
+
+.quiz-page .quiz-progress-box {
+  height: auto;
+}
+
+.quiz-page .quiz-results {
+  margin-top: 2rem;
+}
+
+.quiz-page .quiz-results-title {
+  color: #c8aa6e;
+  text-shadow: 1px 1px 2px rgb(0, 0, 0);
+}
+
+.quiz-page .quiz-results-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.quiz-page .quiz-result-item {
+  padding: 0.75rem 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+.quiz-page .quiz-result-q {
+  font-weight: bold;
+  margin-bottom: 0.25rem;
+}
+
+.quiz-page .quiz-result-a {
+  opacity: 0.95;
+}
+
+.quiz-page .cPara2 {
+  color: white;
+}

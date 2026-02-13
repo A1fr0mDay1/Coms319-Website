@@ -1,0 +1,4 @@
+any data here in the mongobackupdata is NOT simply pulled from static json by frontend, and these files
+have no functional utility as it relates to the context of them being files inside the project. 
+the purpose of these files is simply so that the developers have clean json files on the repo in which
+they can import to mongodb compass individually.

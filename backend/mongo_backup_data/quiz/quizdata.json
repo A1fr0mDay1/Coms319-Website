@@ -1,0 +1,224 @@
+[
+  {
+    "id": 1,
+    "key": "urgot",
+    "name": "Urgot",
+    "questions": [
+      {
+        "qid": 1,
+        "prompt": "In what year did Urgot’s major rework/VGU occur (as described on the site)?",
+        "options": ["2015", "2016", "2017", "2018"],
+        "answer": "2017"
+      },
+      {
+        "qid": 2,
+        "prompt": "What is the name of Urgot’s execution-style ultimate mentioned on the site?",
+        "options": ["Fear Beyond Death", "Demacian Justice", "Death Lotus", "Noxian Guillotine"],
+        "answer": "Fear Beyond Death"
+      },
+      {
+        "qid": 3,
+        "prompt": "Which ability is described as giving Urgot displacement and engage potential?",
+        "options": ["Disdain", "Conquering Sands", "Spell Shield", "Void Spike"],
+        "answer": "Disdain"
+      },
+      {
+        "qid": 4,
+        "prompt": "Urgot’s finisher drags enemies into his grinder when they fall below what condition?",
+        "options": ["A health threshold", "Level 16", "100 mana", "Two stacks of poison"],
+        "answer": "A health threshold"
+      },
+      {
+        "qid": 5,
+        "prompt": "Modern Urgot’s passive is described as his “shotgun knees”—what name is used in the writeup?",
+        "options": ["Echoing Flames", "Ricochet", "Isolation", "Siphoning Strike"],
+        "answer": "Echoing Flames"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "key": "sivir",
+    "name": "Sivir",
+    "questions": [
+      {
+        "qid": 6,
+        "prompt": "Which patch is cited for Sivir’s mid-scope update on the site?",
+        "options": ["11.12", "12.13", "13.10", "14.01"],
+        "answer": "12.13"
+      },
+      {
+        "qid": 7,
+        "prompt": "Which Sivir ability is described as her core defensive outplay tool?",
+        "options": ["Spell Shield", "Rupture", "Taste Their Fear", "Emperor’s Divide"],
+        "answer": "Spell Shield"
+      },
+      {
+        "qid": 8,
+        "prompt": "What is the name of Sivir’s ultimate in the writeup?",
+        "options": ["On The Hunt", "Void Assault", "Fear Beyond Death", "Fury of the Sands"],
+        "answer": "On The Hunt"
+      },
+      {
+        "qid": 9,
+        "prompt": "What is the name of Sivir’s W ability as referenced in the history writeup?",
+        "options": ["Ricochet", "Disdain", "Leap", "Wither"],
+        "answer": "Ricochet"
+      },
+      {
+        "qid": 10,
+        "prompt": "Which event is referenced for an iconic Sivir moment in the writeup?",
+        "options": ["2015 World Championship quarterfinals", "2017 World Finals", "2024 MSI finals", "2019 Mid-Season Invitational"],
+        "answer": "2015 World Championship quarterfinals"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "key": "khazix",
+    "name": "Kha'Zix",
+    "questions": [
+      {
+        "qid": 11,
+        "prompt": "Which mechanic name is emphasized as central to Kha’Zix’s assassin identity?",
+        "options": ["Isolation", "Ricochet", "Feast", "Sand Soldiers"],
+        "answer": "Isolation"
+      },
+      {
+        "qid": 12,
+        "prompt": "Which ability is described as Kha’Zix’s primary damage tool?",
+        "options": ["Taste Their Fear (Q)", "Boomerang Blade (Q)", "Rupture (Q)", "Siphoning Strike (Q)"],
+        "answer": "Taste Their Fear (Q)"
+      },
+      {
+        "qid": 13,
+        "prompt": "Which ability provides Kha’Zix’s mobility (jump) according to the midterm writeup?",
+        "options": ["Leap (E)", "Wither (W)", "Disdain (E)", "Feral Scream (W)"],
+        "answer": "Leap (E)"
+      },
+      {
+        "qid": 14,
+        "prompt": "Which ultimate grants Kha’Zix invisibility (as described)?",
+        "options": ["Void Assault", "On The Hunt", "Emperor’s Divide", "Fear Beyond Death"],
+        "answer": "Void Assault"
+      },
+      {
+        "qid": 15,
+        "prompt": "What is said to happen as Kha’Zix gets kills in the description?",
+        "options": ["He evolves by absorbing prey strength", "He permanently gains attack range", "He becomes immune to crowd control", "He copies enemy ultimates"],
+        "answer": "He evolves by absorbing prey strength"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "key": "chogath",
+    "name": "Cho'Gath",
+    "questions": [
+      {
+        "qid": 16,
+        "prompt": "What is Cho’Gath’s ultimate called in the midterm writeup?",
+        "options": ["Feast (R)", "Void Assault (R)", "On The Hunt (R)", "Fear Beyond Death (R)"],
+        "answer": "Feast (R)"
+      },
+      {
+        "qid": 17,
+        "prompt": "What does Cho’Gath gain permanently when Feast gets a killing blow (as described)?",
+        "options": ["Permanent health and size", "Permanent mana and cooldown reduction", "Permanent crit chance and lifesteal", "Permanent movement speed and range"],
+        "answer": "Permanent health and size"
+      },
+      {
+        "qid": 18,
+        "prompt": "Which ability is described as preventing enemies from using abilities?",
+        "options": ["Feral Scream (W)", "Rupture (Q)", "Wither (W)", "Conquering Sands (Q)"],
+        "answer": "Feral Scream (W)"
+      },
+      {
+        "qid": 19,
+        "prompt": "What type of update is Cho’Gath said to have received (not a full VGU)?",
+        "options": ["Texture and model update", "Complete kit rework", "Full VGU with new abilities", "Role swap to marksman"],
+        "answer": "Texture and model update"
+      },
+      {
+        "qid": 20,
+        "prompt": "What legendary moment is mentioned for Cho’Gath?",
+        "options": ["Huni stunned all 5 enemy players with one ability (2017 world finals)", "Bang used On The Hunt to start a fight", "Azir performed the Shurima Shuffle for a pentakill", "Kha’Zix won Worlds in a finals sweep"],
+        "answer": "Huni stunned all 5 enemy players with one ability (2017 world finals)"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "key": "nasus",
+    "name": "Nasus",
+    "questions": [
+      {
+        "qid": 21,
+        "prompt": "Which Nasus ability is described as permanently gaining damage on last hits?",
+        "options": ["Siphoning Strike (Q)", "Rupture (Q)", "Ricochet (W)", "Void Spike (W)"],
+        "answer": "Siphoning Strike (Q)"
+      },
+      {
+        "qid": 22,
+        "prompt": "What does Wither (W) reduce, according to the midterm writeup?",
+        "options": ["Move speed and attack speed", "Armor and magic resist", "Health regeneration only", "Mana regeneration only"],
+        "answer": "Move speed and attack speed"
+      },
+      {
+        "qid": 23,
+        "prompt": "What is the name of Nasus’s ultimate in the writeup?",
+        "options": ["Fury of the Sands", "Fear Beyond Death", "Void Assault", "Emperor’s Divide"],
+        "answer": "Fury of the Sands"
+      },
+      {
+        "qid": 24,
+        "prompt": "Nasus is described as an Ascended from which region?",
+        "options": ["Shurima", "Noxus", "Demacia", "Ionia"],
+        "answer": "Shurima"
+      },
+      {
+        "qid": 25,
+        "prompt": "When is Nasus said to have last been picked in professional play in the midterm writeup?",
+        "options": ["2024", "2022", "2020", "2018"],
+        "answer": "2024"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "key": "azir",
+    "name": "Azir",
+    "questions": [
+      {
+        "qid": 26,
+        "prompt": "What is the famous Azir combo called, mentioned in the midterm writeup?",
+        "options": ["The Shurima Shuffle", "Fear Beyond Death", "Isolation Burst", "The Sands Stack"],
+        "answer": "The Shurima Shuffle"
+      },
+      {
+        "qid": 27,
+        "prompt": "What is Azir’s ultimate called in the midterm writeup?",
+        "options": ["Emperor’s Divide", "On The Hunt", "Feast", "Void Assault"],
+        "answer": "Emperor’s Divide"
+      },
+      {
+        "qid": 28,
+        "prompt": "Which ability lets Azir dash to his soldiers (as described)?",
+        "options": ["Shifting Sands (E)", "Wither (W)", "Disdain (E)", "Leap (E)"],
+        "answer": "Shifting Sands (E)"
+      },
+      {
+        "qid": 29,
+        "prompt": "Which ability repositions Azir’s soldiers (as described)?",
+        "options": ["Conquering Sands (Q)", "Rupture (Q)", "Boomerang Blade (Q)", "Taste Their Fear (Q)"],
+        "answer": "Conquering Sands (Q)"
+      },
+      {
+        "qid": 30,
+        "prompt": "Azir’s gameplay is described as being built around what core concept?",
+        "options": ["Sand Soldiers", "Feast stacks", "Isolation", "Shotgun knees"],
+        "answer": "Sand Soldiers"
+      }
+    ]
+  }
+]
